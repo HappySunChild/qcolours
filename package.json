@@ -3,7 +3,11 @@
 	"publisher": "HappySunChild",
 	"displayName": "Questionable Colour Schemes",
 	"description": "A collection of colour themes that I personally use while working in VSC.",
-	"version": "0.1.0",
+	"repository": {
+		"url": "https://github.com/HappySunChild/qcolours"
+	},
+	"license": "MIT",
+	"version": "0.2.0",
 	"engines": {
 		"vscode": "*"
 	},
