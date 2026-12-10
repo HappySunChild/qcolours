@@ -1,6 +1,7 @@
 {
 	"semanticHighlighting": true,
 	"colors": {
+		"focusBorder": "#68de66",
 		// BRACKETS
 		"editorBracketHighlight.foreground1": "#7bb3f8",
 		"editorBracketHighlight.foreground2": "#73e26d",
