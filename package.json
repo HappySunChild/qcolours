@@ -30,6 +30,12 @@
 				"uiTheme": "vs-dark",
 				"path": "./themes/pig-iron-color-theme.json",
 				"id": "pig-iron"
+			},
+			{
+				"label": "Veridium",
+				"uiTheme": "vs-dark",
+				"path": "./themes/veridium-color-theme.json",
+				"id": "veridium"
 			}
 		]
 	}
